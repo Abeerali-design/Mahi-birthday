@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#fff0f5">
+<title>A Little World of Mahi</title>
+<style>
+:root{--pink:#f7b8cc;--rose:#d96f98;--lav:#dcd3f5;--ink:#57465b;--cream:#fffaf7}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:linear-gradient(145deg,#fff4f6,#f8f2ff 55%,#fffaf2);color:var(--ink);font-family:Georgia,'Times New Roman',serif;overflow-x:hidden}
+button{font:inherit}
+.wrap{width:min(900px,92%);margin:auto}
+.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:55px 18px;position:relative;overflow:hidden}
+.glow{position:absolute;width:260px;height:260px;border-radius:50%;filter:blur(55px);opacity:.42;pointer-events:none}
+.g1{background:#f7b8cc;top:8%;left:-90px}.g2{background:#cfc2f4;right:-100px;bottom:5%}
+.hero-inner{position:relative;z-index:1;max-width:680px}
+.eyebrow{font:600 12px/1.4 Arial,sans-serif;letter-spacing:4px;text-transform:uppercase;color:#b16e91}
+h1{font-size:clamp(48px,10vw,88px);font-weight:normal;line-height:.98;margin:18px 0;color:#bd6d91}
+h1 span{font-style:italic;color:#8b78b5}
+.subtitle{font-size:clamp(17px,3vw,21px);line-height:1.7;max-width:520px;margin:22px auto;color:#76677a}
+.primary,.soft{border:0;border-radius:999px;padding:15px 25px;cursor:pointer;transition:.2s;box-shadow:0 8px 22px #d9a7bd35}
+.primary{background:#d985a7;color:white}.soft{background:#fff;color:#a96789;border:1px solid #f0d5e1}
+.primary:hover,.soft:hover{transform:translateY(-3px);filter:brightness(1.03)}
+.tiny{font:12px Arial,sans-serif;color:#9b879b;margin-top:16px}
+.section{padding:78px 0}
+.section h2{text-align:center;font-size:clamp(30px,6vw,45px);font-weight:normal;color:#a96891;margin:0 0 14px}
+.intro{text-align:center;line-height:1.8;max-width:620px;margin:0 auto 30px;color:#786a7c}
+.paper{background:#ffffffc9;border:1px solid #f1dce7;border-radius:26px;padding:clamp(23px,5vw,42px);box-shadow:0 18px 55px #cba9bd20}
+.letter{font-size:18px;line-height:1.95;white-space:pre-line}
+.signature{font-style:italic;color:#b36d90;font-size:21px;margin-top:22px}
+.envelopes{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:15px;margin-top:28px}
+.envelope{background:#fff;border:1px solid #f1dce7;border-radius:20px;padding:24px 16px;text-align:center;cursor:pointer;color:#82617b;min-height:145px;transition:.2s}
+.envelope:hover{transform:translateY(-4px);box-shadow:0 12px 25px #cba9bd25}
+.envelope .emoji{font-size:31px;display:block;margin-bottom:12px}
+.envelope strong{display:block;font-size:17px;font-weight:normal;color:#a96891}
+.envelope small{display:block;font:12px Arial,sans-serif;margin-top:8px;color:#9d8c9d}
+.message{display:none;margin-top:18px;background:#fff9fc;border:1px dashed #e6b9cd;border-radius:18px;padding:22px;line-height:1.8;text-align:center}
+.message.show{display:block;animation:fade .35s ease}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.wish{text-align:center;background:linear-gradient(135deg,#fbe2eb,#eee8fc);border-radius:28px;padding:42px 22px}
+.wish p{font-size:20px;line-height:1.8;max-width:600px;margin:12px auto 24px}
+footer{text-align:center;padding:35px 15px 55px;color:#a18c9e;font:12px Arial,sans-serif;letter-spacing:1px}
+.heart{position:fixed;bottom:-30px;pointer-events:none;z-index:5;animation:floatUp linear forwards;opacity:.7}
+@keyframes floatUp{to{transform:translateY(-110vh) rotate(25deg);opacity:0}}
+.hidden{display:none!important}
+@media(max-width:520px){.section{padding:58px 0}.paper{border-radius:20px}.letter{font-size:17px}}
+</style>
+</head>
+<body>
+<header class="hero" id="top">
+  <div class="glow g1"></div><div class="glow g2"></div>
+  <div class="hero-inner">
+    <div class="eyebrow">A tiny celebration of you</div>
+    <h1>Happy 19th,<br><span>Mahi!</span></h1>
+    <p class="subtitle">A little corner of the internet, made just for you — because ordinary birthday wishes simply wouldn't do.</p>
+    <button class="primary" onclick="document.getElementById('letter').scrollIntoView({behavior:'smooth'})">Open your little surprise ♡</button>
+    <div class="tiny">Made with love, just for Mahi</div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="section" id="letter">
+    <h2>A letter for you</h2>
+    <p class="intro">Some things are easier to feel than to say. Today, I wanted to put a few of them into words.</p>
+    <div class="paper">
+      <div class="letter">Dear Mahi,
+
+Happy 19th birthday!
+
+I hope this new chapter brings you peaceful days, unexpected happiness, exciting opportunities, and countless reasons to smile.
+
+Thank you for being my sister — for all the little moments, the laughter, the conversations, and even the silly disagreements that are part of being siblings.
+
+You deserve to feel loved, appreciated, and celebrated. I hope you never forget how special you are to the people around you.
+
+As you step into 19, I wish you courage for the things you dream of, patience for the things that take time, and happiness in the little things along the way.
+
+No matter how grown-up you get, you'll always be my sister, and I'll always be cheering for you.
+
+Have the loveliest birthday. ♡</div>
+      <div class="signature">With lots of love,<br>Your younger sibling ♡</div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Little envelopes for you</h2>
+    <p class="intro">Choose an envelope. Each one has a tiny message waiting inside.</p>
+    <div class="envelopes">
+      <button class="envelope" onclick="reveal('m1')"><span class="emoji">💌</span><strong>A little reminder</strong><small>Tap to open</small></button>
+      <button class="envelope" onclick="reveal('m2')"><span class="emoji">🌷</span><strong>A wish for your year</strong><small>Tap to open</small></button>
+      <button class="envelope" onclick="reveal('m3')"><span class="emoji">✨</span><strong>A sibling fact</strong><small>Tap to open</small></button>
+      <button class="envelope" onclick="reveal('m4')"><span class="emoji">🧸</span><strong>A tiny promise</strong><small>Tap to open</small></button>
+    </div>
+    <div class="message" id="m1">You don't have to have everything figured out. You're allowed to learn, grow, change your mind, and take life one step at a time. I'm proud to be your sibling. ♡</div>
+    <div class="message" id="m2">May 19 bring you beautiful opportunities, kind people, new experiences, confidence in yourself, and memories you'll look back on with a smile. 🌷</div>
+    <div class="message" id="m3">Even when we annoy each other, I wouldn't trade having you as my sister. That's a permanent sibling fact. 😂♡</div>
+    <div class="message" id="m4">I promise to keep cheering for you, laughing with you, and being there for the little and big moments — even when we disagree about absolutely everything.</div>
+  </section>
+
+  <section class="section">
+    <div class="wish">
+      <div class="eyebrow">One last thing...</div>
+      <h2>Here's to 19, Mahi ♡</h2>
+      <p>May this year be gentle with your heart, generous with its surprises, and full of moments that remind you how wonderful life can be.</p>
+      <button class="primary" onclick="celebrate()">Send a little birthday magic ✨</button>
+      <p id="finalNote" class="hidden" style="font-style:italic;color:#a96891">The world is lucky to have you in it. Happy birthday, Mahi! ♡</p>
+    </div>
+  </section>
+</main>
+<footer>MADE ESPECIALLY FOR MAHI · WITH LOVE ♡</footer>
+
+<script>
+function reveal(id){
+  document.querySelectorAll('.message').forEach(el=>el.classList.remove('show'));
+  document.getElementById(id).classList.add('show');
+  document.getElementById(id).scrollIntoView({behavior:'smooth',block:'nearest'});
+}
+function floatHeart(){
+  const h=document.createElement('div');
+  h.className='heart';
+  h.textContent=['♡','♥','✦','💕'][Math.floor(Math.random()*4)];
+  h.style.left=Math.random()*100+'vw';
+  h.style.fontSize=(14+Math.random()*18)+'px';
+  h.style.color=['#d985a7','#b8a6df','#e7a9c3'][Math.floor(Math.random()*3)];
+  h.style.animationDuration=(5+Math.random()*5)+'s';
+  document.body.appendChild(h);
+  setTimeout(()=>h.remove(),10500);
+}
+setInterval(floatHeart,950);
+function celebrate(){
+  document.getElementById('finalNote').classList.remove('hidden');
+  for(let i=0;i<22;i++)setTimeout(floatHeart,i*90);
+}
+</script>
+</body>
+</html>
